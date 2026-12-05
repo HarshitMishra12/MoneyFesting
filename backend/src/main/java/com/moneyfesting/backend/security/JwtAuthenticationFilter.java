@@ -50,6 +50,8 @@ public class JwtAuthenticationFilter extends OncePerRequestFilter {
                                 java.util.Collections.emptyList()
                         );
 
+                authentication.setDetails(jwtService.extractUserId(token));
+
                 SecurityContextHolder
                         .getContext()
                         .setAuthentication(authentication);

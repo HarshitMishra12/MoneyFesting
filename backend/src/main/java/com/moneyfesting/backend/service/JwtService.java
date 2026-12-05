@@ -56,6 +56,11 @@ public class JwtService {
         return extractClaims(token).getSubject();
     }
 
+    public Long extractUserId(String token) {
+        Object id = extractClaims(token).get("userId");
+        return id == null ? null : ((Number) id).longValue();
+    }
+
     public boolean isTokenValid(String token) {
 
         try {

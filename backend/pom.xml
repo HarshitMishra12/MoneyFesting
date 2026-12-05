@@ -64,6 +64,19 @@
     <artifactId>spring-boot-starter-security</artifactId>
 </dependency>
 
+        <!-- WebSocket (live market prices) -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-websocket</artifactId>
+        </dependency>
+
+        <!-- In-memory DB for the 'dev' profile and tests (no MySQL needed) -->
+        <dependency>
+            <groupId>com.h2database</groupId>
+            <artifactId>h2</artifactId>
+            <scope>runtime</scope>
+        </dependency>
+
         <!-- Testing -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
