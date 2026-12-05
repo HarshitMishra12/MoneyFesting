@@ -1,6 +1,6 @@
 # MoneyFesting
 
-MoneyFesting is a full-stack **paper trading platform** inspired by modern stock trading apps — a live simulated market, virtual money, and an **agentic AI copilot** that analyses your portfolio and drafts trades for you to confirm.
+MoneyFesting is a full-stack **paper trading platform** inspired by modern stock trading apps  a live simulated market, virtual money, and an **agentic AI copilot** that analyses your portfolio and drafts trades for you to confirm.
 
 ## Features
 
